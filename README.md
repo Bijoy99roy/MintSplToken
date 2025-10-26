@@ -17,6 +17,9 @@ npm install
 ```
 
 ## Run 
+
+Update `metadata` information inside index.ts for your unique token
+
 ```bash
 ts-node src/index.ts
 ```
